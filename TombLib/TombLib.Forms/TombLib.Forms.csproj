@@ -1,6 +1,6 @@
 ﻿<Project Sdk="Microsoft.NET.Sdk">
   <PropertyGroup>
-    <TargetFramework>net6.0-windows</TargetFramework>
+    
     <LangVersion>12</LangVersion>
     <OutputType>Library</OutputType>
     <RootNamespace>TombLib</RootNamespace>
@@ -112,7 +112,7 @@
     <ProjectReference Include="..\TombLib\TombLib.csproj" />
   </ItemGroup>
   <ItemGroup>
-    <PackageReference Include="NLog" Version="5.0.0" />
+    <PackageReference Include="NLog" />
   </ItemGroup>
   <ItemGroup>
     <Compile Remove="Forms\DarkDataGridViewControls.cs" />

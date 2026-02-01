@@ -1,6 +1,6 @@
 ﻿<Project Sdk="Microsoft.NET.Sdk">
   <PropertyGroup>
-    <TargetFramework>net6.0-windows</TargetFramework>
+    
     <OutputType>Library</OutputType>
     <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
     <UseWindowsForms>true</UseWindowsForms>
@@ -108,7 +108,7 @@
     <Content Include="Resources\wad_file.ico" />
   </ItemGroup>
   <ItemGroup>
-    <PackageReference Include="IconUtilities" Version="1.0.2" />
+    <PackageReference Include="IconUtilities" />
   </ItemGroup>
   <ItemGroup>
     <EmbeddedResource Update="Properties\Resources.resx">

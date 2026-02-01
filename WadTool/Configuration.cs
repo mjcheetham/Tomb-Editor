@@ -1,6 +1,7 @@
 ﻿using System.Drawing;
 using System.Numerics;
 using TombLib;
+using TombLib.Rendering;
 
 namespace WadTool
 {
@@ -49,6 +50,7 @@ namespace WadTool
         public float RenderingItem_FieldOfView { get; set; } = 50.0f;
         public bool RenderingItem_ShowDebugInfo { get; set; } = false;
         public bool RenderingItem_Antialias { get; set; } = true;
+        public GraphicsBackend RenderingItem_GraphicsBackend { get; set; } = GraphicsBackend.Auto;
         public bool RenderingItem_Animate { get; set; } = true;
         public Vector4 RenderingItem_BackgroundColor { get; set; } = new Vector4(0.65f, 0.65f, 0.65f, 1.0f);
 

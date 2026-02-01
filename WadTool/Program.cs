@@ -61,6 +61,18 @@ namespace WadTool
 
                 TrCatalog.LoadCatalog(DefaultPaths.EngineCatalogsDirectory);
 
+                // Initialize rendering device with configured backend
+                try
+                {
+                    TombLib.Graphics.DeviceManager.Initialize(configuration.RenderingItem_GraphicsBackend);
+                }
+                catch (Exception ex)
+                {
+                    log.HandleException(ex);
+                    MessageBox.Show("Failed to initialize rendering device.\nCheck the log file for details.\n\n" + ex.Message, "Rendering Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                    Environment.Exit(1);
+                }
+
                 Application.AddMessageFilter(new ControlScrollFilter());
                 SynchronizationContext.SetSynchronizationContext(new WindowsFormsSynchronizationContext());
 

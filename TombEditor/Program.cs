@@ -104,6 +104,18 @@ namespace TombEditor
                         Environment.Exit(1);
                     }
 
+                    // Initialize rendering device with configured backend
+                    try
+                    {
+                        TombLib.Graphics.DeviceManager.Initialize(configuration.Rendering3D_GraphicsBackend);
+                    }
+                    catch (Exception ex)
+                    {
+                        log.HandleException(ex);
+                        MessageBox.Show("Failed to initialize rendering device.\nCheck the log file for details.\n\n" + ex.Message, "Rendering Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                        Environment.Exit(1);
+                    }
+
                     // Run
                     Editor editor = new Editor(SynchronizationContext.Current, configuration);
 

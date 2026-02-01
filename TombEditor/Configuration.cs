@@ -87,6 +87,7 @@ namespace TombEditor
         public bool Rendering3D_FontIsBold { get; set; } = true;
         public bool Rendering3D_DrawFontOverlays { get; set; } = true;
         public bool Rendering3D_Antialias { get; set; } = true;
+        public GraphicsBackend Rendering3D_GraphicsBackend { get; set; } = GraphicsBackend.Auto;
         public bool Rendering3D_SafeMode { get; set; } = false;
         public bool Rendering3D_ResetCameraOnRoomSwitch { get; set; } = true;
         public bool Rendering3D_AnimateCameraOnDoubleClickRoomSwitch { get; set; } = true;
